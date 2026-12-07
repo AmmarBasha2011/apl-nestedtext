@@ -1,0 +1,20 @@
+{
+  "name": "nestedtext",
+  "package": "nestedtext",
+  "version": "1.0.0",
+  "title": "مكتبة nestedtext — مكتبة nestedtext للغة APL للغة APL",
+  "description": "مكتبة nestedtext للغة APL. كلمات عربية للغة APL تلف حزمة nestedtext.",
+  "entry": "nestedtext_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nestedtext"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nestedtext"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nestedtext"
+}

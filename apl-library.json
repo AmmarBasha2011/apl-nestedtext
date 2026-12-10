@@ -3,7 +3,7 @@
  "package": "nestedtext",
  "version": "1.0.0",
  "title": "مكتبة nestedtext للغة APL",
- "description": "مكتبة nestedtext للغة APL. كلمات عربية للغة APL تلف حزمة nestedtext.",
+ "description": "صيغة بيانات مقروءة للبشر بأسماء عربية: القراءة والكتابة والتحقق.",
  "entry": "nestedtext_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
